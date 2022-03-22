@@ -9,6 +9,8 @@ General Stitching
 
   [【影像處理】利用OpenCV拼接全景圖片](https://makerpro.cc/2019/11/make-a-panoramas-photo-through-opencv/)
 
+[影像拼接 (Image Stitching) 基於特徵匹配 (Feature Matching) 和 RANSAC 演算法](https://tigercosmos.xyz/post/2020/05/cv/image-stitching/)
+
 Panorama Stitching
 * Stitch with some fisheye images
   Reference links:
